@@ -124,11 +124,10 @@ Enter your account password if asked. Review the package changes and confirm whe
 
 ## Test record
 
-Complete this section after following the guide on a real machine or virtual machine:
+The project maintainer reports that the installation walkthrough completed successfully on 29 December 2026. Add the release and setup details below so other people can reproduce the test.
 
-- Ubuntu Server release tested: **Not yet tested**
-- Test date: **Not yet tested**
-- Computer or virtual machine details: **Not yet tested**
+- Ubuntu Server release tested: **To be added**
+- Computer or virtual machine details: **To be added**
 - Steps or screenshots that need correction: **Add findings here**
 
-Replace the test record with real details after testing. Do not describe this guide as tested until you have completed an installation with it.
+Retest the guide when a new Ubuntu Server release changes the installer screens or choices.
