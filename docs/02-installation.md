@@ -126,7 +126,7 @@ Enter your account password if asked. Review the package changes and confirm whe
 
 The installation walkthrough was tested successfully on 29 December 2026 by the project maintainer on a PC and by a friend in a virtual machine.
 
-- Ubuntu Server release tested: **To be added**
+- Ubuntu Server release tested: **Tested and working (release number not recorded)**
 - Test environments: **Project maintainer's PC; friend's virtual machine**
 - Steps or screenshots that need correction: **Add findings here**
 
