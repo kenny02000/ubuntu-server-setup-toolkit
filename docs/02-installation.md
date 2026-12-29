@@ -124,10 +124,10 @@ Enter your account password if asked. Review the package changes and confirm whe
 
 ## Test record
 
-The project maintainer reports that the installation walkthrough completed successfully on 29 December 2026. Add the release and setup details below so other people can reproduce the test.
+The installation walkthrough was tested successfully on 29 December 2026 by the project maintainer on a PC and by a friend in a virtual machine.
 
 - Ubuntu Server release tested: **To be added**
-- Computer or virtual machine details: **To be added**
+- Test environments: **Project maintainer's PC; friend's virtual machine**
 - Steps or screenshots that need correction: **Add findings here**
 
 Retest the guide when a new Ubuntu Server release changes the installer screens or choices.
