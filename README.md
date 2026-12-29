@@ -35,4 +35,4 @@ Suggestions, corrections, and clear screenshots are welcome. Please open an issu
 
 ## License
 
-License to be selected before public release.
+Licensed under the MIT License. See [LICENSE](LICENSE) for details.
